@@ -1,0 +1,205 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+header {
+    width: 100%;
+    box-shadow: 0 0 8px gray;
+    padding: 20px;
+    position: fixed;
+    background-color: white;
+    z-index: 10;
+}
+
+header nav {
+    width: 1108px;
+    margin: auto;
+}
+
+header nav ul {
+    display: inline-block;
+}
+
+header nav ul.right {
+    float: right;
+}
+
+header nav ul li {
+    display: inline-block;
+}
+
+header nav ul li a {
+    display: inline-block;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #9E9AA8;
+    font-weight: 900;
+}
+
+header nav ul li a.logo {
+    font-size: 25px;
+    color: black;
+}
+
+.btn {
+    border: none;
+    background-color: #2BD0D0;
+    padding: 12px 24px;
+    border-radius: 28px;
+    color: white;
+    font-weight: bolder;
+}
+
+section {
+    width: 100%;
+    padding: 100px 20px 0;
+}
+
+section .section__wrapper {
+    width: 1108px;
+    margin: auto;
+
+}
+
+section .section__wrapper .section__item {
+    width: 49%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+section .section__wrapper .section__item img {
+    width: 100%;
+
+}
+
+h1 {
+    font-size: 65px;
+}
+
+
+form {
+    width: 1108px;
+    background-color: #3A3054;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    position: relative;
+    top: 50px;
+    z-index: 1;
+}
+
+form input {
+    width: 85%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+form .btn {
+    border-radius: 10px;
+    padding: 15px;
+    width: 13%;
+}
+
+
+main {
+    background-color: gainsboro;
+    padding: 150px 20px 80px;
+}
+
+main .main__wrapper {
+    width: 1108px;
+    margin: auto;
+    text-align: center;
+}
+
+main .main__wrapper .main__card {
+    background-color: white;
+    width: 30%;
+    display: inline-block;
+    box-shadow: 0 0 8px gainsboro;
+    margin: 40px 1%;
+    padding: 0 25px 25px;
+    text-align: left;
+    position: relative;
+
+}
+
+main .main__wrapper .main__card span {
+    display: inline-block;
+    padding: 20px;
+    background-color: #3A3054;
+    border-radius: 50%;
+    position: relative;
+    top: -40px;
+}
+
+main .main__wrapper .main__card.second {
+    top: 50px;
+}
+
+main .main__wrapper .main__card.third {
+    top: 100px;
+}
+
+.boosted {
+    width: 100%;
+    background-color: #4B3F6B;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+
+
+footer {
+    width: 100%;
+    background-color: #232127;
+    color: white;
+    padding: 40px 20px;
+}
+
+footer .footer__wrapper {
+    width: 1108px;
+    margin: auto;
+    text-align: center;
+}
+
+footer .footer__wrapper .footer__card {
+    width: 19%;
+    display: inline-block;
+    vertical-align: top;
+}
+
+footer .footer__wrapper .footer__card h2 {
+    font-size: 32px;
+}
+
+footer .footer__wrapper .footer__card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+footer .footer__wrapper .footer__card ul {
+    list-style: none;
+
+}
+
+footer .footer__wrapper .footer__card ul li a {
+    text-decoration: none;
+    color: #BFBFBF;
+}
+
+footer .footer__wrapper .footer__card.social a {
+text-decoration: none;
+color: white;
+display: inline-block;
+margin: 0 5px;
+font-size: 22px ;
+}
